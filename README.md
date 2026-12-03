@@ -109,6 +109,21 @@ Reimplementation of 40+ functions from `libc` from scratch — memory, strings, 
 <br/>
 </details>
 
+<details>
+<summary><b>✅ Milestone 3 &nbsp;—&nbsp; Codexion · Call Me Maybe · Fly-in · Exam Rank 03</b></summary>
+<br/>
+
+**Codexion** — Concurrency project in C: multi-threaded simulation with POSIX threads and mutexes, focused on resource sharing, scheduling, and avoiding deadlocks and starvation.
+
+**Call Me Maybe** — Python project on LLM function calling: getting a model to map natural-language requests to structured function calls.
+
+**Fly-in** — Python project on pathfinding and routing: planning efficient multi-agent movement over a graph.
+
+**Exam Rank 03** — Timed solo exam, no internet, under exam conditions.
+
+<br/>
+</details>
+
 ---
 
 ## 🐍 Python — Curso em Vídeo (Gustavo Guanabara)
